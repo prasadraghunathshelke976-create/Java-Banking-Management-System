@@ -1,0 +1,9 @@
+out/
+data/accounts.dat
+data/accounts.dat.tmp
+data/transactions.dat
+data/transactions.dat.tmp
+data/pending-changes.dat
+data/pending-changes.dat.tmp
+*.class
+.vscode/
